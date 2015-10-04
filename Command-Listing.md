@@ -38,13 +38,13 @@ Defaulted 1.0. Alpha multiplier for indicators. Range is from 0.0 (0%, fully tra
 `sv_hitnums_critmode mode`
 Defaulted to 7. Sets how critical indicators are shown (See list below)
 * 0 = No Crit (Damage is shown, but not in critical colour)
-* 1 = [i]dmg#[/i] (Damage only, in critical colour)
-* 2 = [i]Crit![/i]
-* 3 = [i]Critical![/i]
-* 4 = [i]Crit dmg#[/i]
-* 5 = [i]Critical dmg#[/i]
-* 6 = [i]Crit![/i] AND [i]dmg#[/i]
-* 7 = [i]Critical![/i] AND [i]dmg#[/i]
+* 1 = _dmg#_ (Damage only, in critical colour)
+* 2 = _Crit!_
+* 3 = _Critical!_
+* 4 = _Crit dmg#_
+* 5 = _Critical dmg#_
+* 6 = _Crit!_ and _dmg#_
+* 7 = _Critical!_ and _dmg#_
 
 `sv_hitnums_animate style`
 Defaulted to 1. Sets style of animation during an indicators lifetime (See list below)
