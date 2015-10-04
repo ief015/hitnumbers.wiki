@@ -132,7 +132,7 @@ Use additive rendering for indicators. (Default is OFF)
 Add outline to indicators. (Default is ON)
 
 ### Colours:
-These are in [RRGGBB hexadecimal format.](http://en.wikipedia.org/wiki/Web_colors#Hex_triplet) For example, `sv_hitnums_color_critical FF00FF` will make critical hits purple.
+These are in [RRGGBB hexadecimal format.](http://en.wikipedia.org/wiki/Web_colors#Hex_triplet) For example, `sv_hitnums_color_critical FF00FF` will make critical hits purple. [Use an online colour wheel to help you with this.](http://www.colorspire.com/rgb-color-wheel/)
 
 `sv_hitnums_color_generic RRGGBB`
 Colour for generic/bullet damage. (Default is _FFE6D2_)
@@ -151,4 +151,3 @@ Colour for acidic/poison/toxic damage. (Default is _8CFF4B_)
 
 `sv_hitnums_color_electric RRGGBB`
 Colour for electric/shock damage. (Default is _64A0FF_)
-
