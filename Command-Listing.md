@@ -33,7 +33,7 @@ Defaulted to 1.0. Time-to-live in seconds. How long until the indicator complete
 Defaulted ON. When enabled, the - (minus) sign on indicators is shown.
 
 `sv_hitnums_alpha 0-1`
-Defaulted 1.0. Alpha multiplier for indicators. Range is from 0.0 (0%, fully transparent) to 1.0 (100% fully opaque).
+Defaulted 1.0. Alpha multiplier for indicators. Range is from 0.0 (0%, fully transparent) to 1.0 (100%, fully opaque).
 
 `sv_hitnums_critmode mode`
 Defaulted to 7. Sets how critical indicators are shown (See list below)
