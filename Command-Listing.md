@@ -106,7 +106,7 @@ These should be set in the server configuration file:
 * For singleplayer or listen servers, use `cfg/listenserver.cfg`
 * You may also edit the font information in the Hit Numbers configuration file `data/hitnumbers/settings.txt`
 
-__**These should not be modified in-game because fonts are only loaded when the player initializes.**__
+**These should not be modified in-game because fonts are only loaded when the player initializes.**
 
 `sv_hitnums_font_name fontname`
 Indicator font face. (Default is _coolvetica_)
