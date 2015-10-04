@@ -95,10 +95,10 @@ Mask ragdolls. (Ragdolls typically don't have health. In that case, `sv_hitnums_
 Mask vehicles. (Same thing with ragdolls.)
 
 `sv_hitnums_mask_props 0/1`
-Mask props. (More specifically; prop_physics* and prop_dynamic*)
+Mask props. (More specifically; `prop_physics*` and `prop_dynamic*`)
 
 `sv_hitnums_mask_world 0/1`
-Mask world. (More specifically; func_* like func_breakable (ie. glass, doors). This one is defaulted OFF.)
+Mask world. (More specifically; `func_*` like `func_breakable` (ie. glass, doors). This one is defaulted OFF.)
 
 ### Font:
 These should be set in the server configuration file:
