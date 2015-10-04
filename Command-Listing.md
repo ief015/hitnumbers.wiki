@@ -59,23 +59,23 @@ Defaulted to 1.0. Multiplier for how much gravity is applied to the indicators. 
 `sv_hitnums_forceinheritance force`
 Defaulted to 1.0. Multiplier for the amount of velocity force applied to the indicators from an impact. Setting this to 0.0 will remove any extra velocity added to the indicators.
 
-`sv_hitnums_forceoffset_xmin`
+`sv_hitnums_forceoffset_xmin min`
 Defaulted to -0.5. The minimum of the range for applying a random force on the X axis when creating an indicator. 
 
-`sv_hitnums_forceoffset_xmax`
+`sv_hitnums_forceoffset_xmax max`
 Defaulted to 0.5. The maximum of the range for applying a random force on the X axis when creating an indicator. 
 
-`sv_hitnums_forceoffset_ymin`
+`sv_hitnums_forceoffset_ymin min`
 Defaulted to -0.5. The minimum of the range for applying a random force on the Y axis when creating an indicator. 
 
-`sv_hitnums_forceoffset_ymax`
+`sv_hitnums_forceoffset_ymax max`
 Defaulted to 0.5. The maximum of the range for applying a random force on the Y axis when creating an indicator. 
 
-`sv_hitnums_forceoffset_zmin`
+`sv_hitnums_forceoffset_zmin min`
 Defaulted to 0.75. The minimum of the range for applying a random force on the Z axis when creating an indicator.
 Note: Critical indicators have a bonus multiplier of 1.5 added on top of this axis. 
 
-`sv_hitnums_forceoffset_zmax`
+`sv_hitnums_forceoffset_zmax max`
 Defaulted to 1.0. The maximum of the range for applying a random force on the Z axis when creating an indicator.
 Note: Critical indicators have a bonus multiplier of 1.5 added on top of this axis. 
 
