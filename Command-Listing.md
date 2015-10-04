@@ -36,7 +36,7 @@ Defaulted ON. When enabled, the - (minus) sign on indicators is shown.
 Defaulted 1.0. Alpha multiplier for indicators. Range is from 0.0 (0%, fully transparent) to 1.0 (100%, fully opaque).
 
 `sv_hitnums_critmode mode`
-Defaulted to 7. Sets how critical indicators are shown (See list below)
+Defaulted to 7. Sets how "critical" indicatiors are shown (See list below)
 * 0 = No Crit (Damage is shown, but not in critical colour)
 * 1 = _dmg#_ (Damage only, in critical colour)
 * 2 = _Crit!_
