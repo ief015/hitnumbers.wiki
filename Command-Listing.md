@@ -57,7 +57,7 @@ Defaulted to 1. Sets style of animation during an indicators lifetime (See list 
 Defaulted to 1.0. Multiplier for how much gravity is applied to the indicators. (for example, 1.0 for normal gravity, 0.0 for no gravity, -1.0 for inverted gravity)
 
 `sv_hitnums_forceinheritance force`
-Defaulted to 1.0. Multiplier for the amount of velocity force applied to the indicators from an impact. Setting this to 0.0 will remove any extra velocity added to the indicators.
+Defaulted to 1.0. Multiplier for the amount of velocity force applied to the indicators from an impact. Setting this to 0.0 will remove any impact force velocity added to the indicators.
 
 `sv_hitnums_forceoffset_xmin min`
 Defaulted to -0.5. The minimum of the range for applying a random force on the X axis when creating an indicator. 
