@@ -4,15 +4,15 @@
 Toggle show/hide the indicators in-game for client only. This command is blocked by default by the server convar sv_hitnums_allowusertoggle (see below, under "Server" category)
 
 `hitnums_debugmode 0/1`
-Enables debug mode for Hit Numbers. This will display performance information related to the updating and rendering of the indicators.
+Defaulted to OFF. Enables debug mode for Hit Numbers. This will display performance information related to the updating and rendering of the indicators.
 
 # Server:
 
 `sv_hitnums_enable 0/1`
-Disable/Enable this addon server-wide. Obviously ON by default.
+Defaulted to ON, duh. Disable/Enable this addon server-wide.
 
 `sv_hitnums_allowusertoggle 0/1`
-Disallow/Allow users to use the client convar hitnums_enable. This is OFF (disallowed) by default.
+Defaulted to OFF. Disallow/Allow users to use the client convar hitnums_enable.
 
 `sv_hitnums_breakablesonly 0/1`
 Defaulted to ON. Set this to OFF (0) to show indicators for indestructable props (like barrels), too.
