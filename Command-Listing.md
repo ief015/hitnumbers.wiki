@@ -12,7 +12,7 @@ Defaulted to OFF. Enables debug mode for Hit Numbers. This will display performa
 Defaulted to ON, duh. Disable/Enable this addon server-wide.
 
 `sv_hitnums_allowusertoggle 0/1`
-Defaulted to OFF. Disallow/Allow users to use the client convar `hitnums_enable`.
+Defaulted to OFF. Disallow/Allow users to use the client convar `hitnums_toggle`.
 
 `sv_hitnums_breakablesonly 0/1`
 Defaulted to ON. Set this to OFF (0) to show indicators for indestructable props (like barrels), too.
