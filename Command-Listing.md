@@ -27,7 +27,7 @@ Defaulted to OFF. Ignore depth testing. Basically, setting this to ON (1) means 
 Defaulted to 0.3. Scale the size of the indicators.
 
 `sv_hitnums_ttl seconds`
-Defaulted to 1.0. Time-to-live in seconds. How long until the indicator completely faded out.
+Defaulted to 1.0. Time-to-live in seconds. How long until the indicator completely fades out.
 
 `sv_hitnums_showsign 0/1`
 Defaulted ON. When enabled, the - (minus) sign on indicators is shown.
